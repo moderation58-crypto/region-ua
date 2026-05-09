@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGION UA | Офіційний сайт</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root { --accent: #ffcc00; --bg: #0a0a0a; --card: #151515; }
+        body { margin: 0; background: var(--bg); color: white; font-family: 'Urbanist', sans-serif; overflow-x: hidden; }
+        header { padding: 20px 10%; display: flex; justify-content: space-between; align-items: center; background: rgba(0,0,0,0.9); border-bottom: 1px solid #222; }
+        .logo { font-size: 28px; font-weight: 800; color: var(--accent); letter-spacing: 2px; }
+        .hero { height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://i.ibb.co/3W6f5Cg/map-bg.jpg'); background-size: cover; padding: 0 10%; }
+        .hero h1 { font-size: 64px; margin: 0; }
+        .hero h1 span { color: var(--accent); }
+        .btn-main { background: var(--accent); color: black; padding: 18px 45px; border-radius: 50px; text-decoration: none; font-weight: bold; margin-top: 30px; transition: 0.3s; font-size: 20px; }
+        .btn-main:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(255,204,0,0.4); }
+        .section { padding: 60px 10%; text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 40px; }
+        .card { background: var(--card); border-radius: 20px; padding: 30px; border: 1px solid #333; transition: 0.3s; }
+        .card:hover { border-color: var(--accent); transform: translateY(-10px); }
+        .card i { font-size: 45px; color: var(--accent); margin-bottom: 20px; }
+        .status-box { background: #111; padding: 35px; border-radius: 20px; border: 2px solid var(--accent); max-width: 700px; margin: 40px auto; }
+        .progress-bar { height: 12px; background: #222; border-radius: 10px; margin: 20px 0; overflow: hidden; }
+        .progress-fill { height: 100%; background: var(--accent); width: 5%; }
+        footer { padding: 40px; text-align: center; border-top: 1px solid #222; color: #555; }
+    </style>
+</head>
+<body>
+    <header><div class="logo">REGION UA</div></header>
+    <div class="hero">
+        <h1>REGION <span>UA</span></h1>
+        <p style="font-size: 20px; color: #aaa; margin-top: 15px;">Твій власний шлях у серці України. Будуй кар'єру, створюй сім'ю або пануй у кримінальному світі.</p>
+        <a href="#download" class="btn-main">ПОЧАТИ ГРАТИ</a>
+    </div>
+    <div class="section">
+        <h2 style="font-size: 40px;">ОБЕРИ СВОЮ <span>ФРАКЦІЮ</span></h2>
+        <div class="grid">
+            <div class="card"><i class="fa-solid fa-shield-halved"></i><h3>НПУ / СБУ</h3><p>Служи та захищай спокій громадян.</p></div>
+            <div class="card"><i class="fa-solid fa-person-military-pointing"></i><h3>ЗСУ</h3><p>Стань на оборону територіальної цілісності.</p></div>
+            <div class="card"><i class="fa-solid fa-suitcase-medical"></i><h3>МЕДИКИ</h3><p>Рятуй життя в найекстремальніших умовах.</p></div>
+            <div class="card"><i class="fa-solid fa-gun"></i><h3>ОПГ</h3><p>Тіньовий бізнес та контроль територій.</p></div>
+        </div>
+    </div>
+    <div class="section" id="download">
+        <div class="status-box">
+            <div style="display: flex; justify-content: space-between;">
+                <span><strong>REGION UA #1</strong> (Київ)</span>
+                <span style="color: var(--accent);">5 / 1000</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <p style="color: #00ff00; font-weight: bold;">СТАТУС: BETA TEST</p>
+        </div>
+        <div style="display: flex; justify-content: center; gap: 20px; margin-top: 30px;">
+            <a href="#" class="btn-main" style="background: #222; color: #fff;">DOWNLOAD APK</a>
+            <a href="#" class="btn-main">PLAY ON PC</a>
+        </div>
+    </div>
+    <footer>&copy; 2026 REGION UA ROLEPLAY. Розроблено для української спільноти.</footer>
+</body>
+</html>
